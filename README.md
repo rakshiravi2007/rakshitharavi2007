@@ -13,13 +13,13 @@ This is Rakshitha Ravi 👋
 - Scientific Literature Review
 
 🚀 Current Goals
-- Build impactful biomedical engineering projects
-- Publish my first research paper
+- Develop biomedical engineering projects
+- Publish my first peer-reviewed research paper
 - Develop CAD models for biomedical applications
-- Pursue higher studies in Germany 🇩🇪
+- Pursue Master's studies in Germany 🇩🇪
 
  🌱 Always Learning
-I enjoy exploring healthcare technologies through projects, internships, and continuous learning while building a strong foundation in biomedical research.
+I am passionate about exploring healthcare technologies through projects, internships, and continuous learning while building a strong foundation in biomedical engineering research.
 
 📫 Connect with Me
 📧 Email: **rakshiravi2007@gmail.com**
